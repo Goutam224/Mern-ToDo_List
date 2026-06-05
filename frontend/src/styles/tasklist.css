@@ -1,0 +1,97 @@
+.task-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.task-heading {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+    font-weight: 600;
+    color: #333;
+}
+
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.task-table thead {
+    background: #111111;
+    color: white;
+}
+
+.task-table th {
+    padding: 15px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.task-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #444;
+}
+
+.task-table tbody tr {
+    transition: background 0.3s ease;
+}
+
+.task-table tbody tr:hover {
+    background-color: #f3f4f6;
+}
+
+.task-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.delete-btn,
+.update-btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+.update-btn {
+    text-decoration: none;
+    background-color: #3b82f6;
+}
+
+.update-btn:hover {
+    background-color: #2563eb;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.checkbox-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
